@@ -1,0 +1,13 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #89f7fe, #66a6ff);
+    color: white;
+}
+
+canvas {
+    background: #000; /* black background for visibility */
+    display: block;
+    margin: 20px auto;
+    border: 3px solid white;
+}

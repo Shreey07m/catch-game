@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Catch the Falling Blocks</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Catch the Falling Blocks</h1>
+    <canvas id="gameCanvas" width="500" height="600"></canvas>
+    <p id="score">Score: 0</p>
+    <script src="{{ url_for('static', filename='game.js') }}"></script>
+</body>
+</html>
